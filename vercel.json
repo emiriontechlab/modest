@@ -44,8 +44,8 @@
     { "source": "/service-individual",                                  "destination": "/",                                                    "statusCode": 301 },
     { "source": "/service",                                                    "destination": "/services",                                            "statusCode": 301 },
 
-    { "source": "/blog-post.html",                                      "destination": "/company-formation",                                   "statusCode": 301 },
-    { "source": "/blog-post",                                           "destination": "/company-formation",                                   "statusCode": 301 },
+    { "source": "/blog-post.html",                                      "destination": "/blog",                                                "statusCode": 301 },
+    { "source": "/blog-post",                                           "destination": "/blog",                                                "statusCode": 301 },
 
     { "source": "/pro-services.html",                                   "destination": "/pro-government-services",                             "statusCode": 301 },
     { "source": "/pro-services",                                        "destination": "/pro-government-services",                             "statusCode": 301 },
