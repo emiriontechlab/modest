@@ -74,7 +74,7 @@
     </url>
     <url>
         <loc>https://modest-uae.ae/pcfc-trakhees-services</loc>
-        <lastmod>2026-12-04</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -116,7 +116,7 @@
     </url>
     <url>
         <loc>https://modest-uae.ae/blog</loc>
-        <lastmod>2026-12-09</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -140,7 +140,7 @@
     </url>
     <url>
         <loc>https://modest-uae.ae/blog/trakhees-approval-process</loc>
-        <lastmod>2026-11-27</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -153,6 +153,12 @@
     <url>
         <loc>https://modest-uae.ae/blog/how-to-open-a-branch-in-jafza</loc>
         <lastmod>2026-12-09</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://modest-uae.ae/blog/trakhees-license-renewal</loc>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
