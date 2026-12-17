@@ -35,6 +35,7 @@
     { "source": "/blog/trakhees-approval-process.html",                 "destination": "/blog/trakhees-approval-process",                      "statusCode": 301 },
     { "source": "/blog/trakhees-license-renewal.html",                  "destination": "/blog/trakhees-license-renewal",                       "statusCode": 301 },
     { "source": "/blog/uae-business-bank-account-rejected.html",        "destination": "/blog/uae-business-bank-account-rejected",             "statusCode": 301 },
+    { "source": "/blog/choose-business-activity-uae-trade-license.html", "destination": "/blog/choose-business-activity-uae-trade-license",     "statusCode": 301 },
     { "source": "/blog/share-transfer-jafza.html",                      "destination": "/blog/share-transfer-jafza",                           "statusCode": 301 },
     { "source": "/blog/how-to-open-a-branch-in-jafza.html",             "destination": "/blog/how-to-open-a-branch-in-jafza",                  "statusCode": 301 },
     { "source": "/blog/company-formation-uae.html",                     "destination": "/blog/company-formation-uae",                          "statusCode": 301 },
